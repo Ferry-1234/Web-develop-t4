@@ -1,0 +1,76 @@
+{
+    "users": [
+        {
+            "firstName": "John",
+            "lastName": "Smith",
+            "email": "john.smith@example.com",
+            "dateOfBirth": "1990-05-15",
+            "address": {
+                "street": "123 Main Street",
+                "city": "New York",
+                "state": "NY",
+                "zipCode": "10001"
+            },
+            "preferences": {
+                "theme": "dark",
+                "language": "English",
+                "notifications": true,
+                "subscription": true
+            }
+        },
+        {
+            "firstName": "Emily",
+            "lastName": "Johnson",
+            "email": "emily.johnson@example.com",
+            "dateOfBirth": "1985-12-10",
+            "address": {
+                "street": "456 Oak Avenue",
+                "city": "Los Angeles",
+                "state": "CA",
+                "zipCode": "90210"
+            },
+            "preferences": {
+                "theme": "light",
+                "language": "English",
+                "notifications": false,
+                "subscription": false
+            }
+        },
+        {
+            "firstName": "Michael",
+            "lastName": "Williams",
+            "email": "michael.williams@example.com",
+            "dateOfBirth": "1995-08-22",
+            "address": {
+                "street": "789 Pine Road",
+                "city": "Chicago",
+                "state": "IL",
+                "zipCode": "60601"
+            },
+            "preferences": {
+                "theme": "auto",
+                "language": "English",
+                "notifications": true,
+                "subscription": true
+            }
+        },
+        {
+            "firstName": "Sarah",
+            "lastName": "Brown",
+            "email": "sarah.brown@example.com",
+            "dateOfBirth": "1988-03-30",
+            "address": {
+                "street": "101 Maple Lane",
+                "city": "Houston",
+                "state": "TX",
+                "zipCode": "77001"
+            },
+            "preferences": {
+                "theme": "dark",
+                "language": "English",
+                "notifications": true,
+                "subscription": true
+            }
+        }
+    ]
+}
